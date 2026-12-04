@@ -1,6 +1,6 @@
 cask "hive-workspace" do
-  version "1.0.69"
-  sha256 "5f7b71fc8b74ceadfcaedf7e21f6cb18888a51da01b9b0011a18bedf288f8400"
+  version "1.0.70"
+  sha256 "6aa4c17821fd4004ffdf555d422c9aa991418ad11e20970641f3d23f354519d2"
 
   url "https://github.com/one-reply/hive/releases/download/v#{version}/Hive-#{version}-macos-arm64.zip"
   name "Hive"
